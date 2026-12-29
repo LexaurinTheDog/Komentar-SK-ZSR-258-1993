@@ -16,6 +16,13 @@ Druhá veta odseku 1 ustanovuje, že železnice sú právnickou osobou a **zapis
 
 Odsek 2 vymedzuje poslanie železníc všeobecne: zabezpečujú prepravné a dopravné služby zodpovedajúce záujmom dopravnej politiky štátu a požiadavkám trhu, vrátane súvisiacich činností. Ustanovenie spája verejný záujem (dopravná politika štátu) s podnikateľským prvkom (požiadavky trhu). Konkrétny rozsah činností však určuje až § 2, ktorý v komentovanom znení zužuje dopravnú činnosť na prevádzkovanie dráh a dopravu na dráhe len na vymedzené účely. Pri výklade odseku 2 preto treba vychádzať z toho, že ide o programové ustanovenie, ktoré sa konkretizuje v § 2, a nie o samostatné oprávnenie na akúkoľvek prepravnú činnosť.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Cdo/17/2020](https://www.nsud.sk/data/att/209/504641.1a946f.pdf) — 24. 2. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Cdo-17-2020.md)
+  > „Vo všetkých civilných sporových konaniach majú procesnú subjektivitu tí, ktorí majú všeobecnú spôsobilosť mať práva a povinnosti podľa hmotného práva, teda všeobecnú hmotnoprávnu subjektivitu. Podľa § 18 ods. 1 a 2 Občianskeho zákonníka spôsobilosť mať práva a povinnosti majú aj právnické osoby, t. j. združenia fyzických alebo právnických osôb, účelové združenia majetku, jednotky územnej samosprávy alebo iné subjekty, o ktorých to ustanovuje zákon. Žalobca bol zriadený v zmysle § 1 ods. 1 zákona č. 258/1993 Z.z. o Železniciach Slovenskej republiky ako právnická osoba, ktorá sa zapisuje do obchodného registra.“
+  >
+  > „Vzhľadom na vyššie uvedené žalovaná nedôvodne namieta, že žalobca nemá procesnú subjektivitu, ktorú zmätočnosť prezumuje ustanovenie § 420 písm. b/ CSP.“
+
 ### § 2 — Predmet činnosti
 
 **Znenie predpisu:**
