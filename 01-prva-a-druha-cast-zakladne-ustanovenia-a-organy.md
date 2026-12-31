@@ -23,6 +23,8 @@ Odsek 2 vymedzuje poslanie železníc všeobecne: zabezpečujú prepravné a dop
   >
   > „Vzhľadom na vyššie uvedené žalovaná nedôvodne namieta, že žalobca nemá procesnú subjektivitu, ktorú zmätočnosť prezumuje ustanovenie § 420 písm. b/ CSP.“
 
+**Procesná subjektivita a vecná legitimácia.** V bodoch 13 až 16 rozsudku 7Cdo/17/2020 najvyšší súd odmietol námietku nedostatku procesnej subjektivity Železníc Slovenskej republiky. Vychádzal z toho, že ich zákon v odseku 1 zriadil ako právnickú osobu. Otázku, či sú nositeľom uplatneného práva ako správca pozemkov, odlíšil od spôsobilosti byť stranou sporu. Vecnú legitimáciu z tohto hľadiska neposudzoval. (ECLI:SK:NSSR:2021:1714203113.4)
+
 ### § 2 — Predmet činnosti
 
 **Znenie predpisu:**
